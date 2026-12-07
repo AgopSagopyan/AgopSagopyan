@@ -1,0 +1,26 @@
+### Keremcem Ertürk
+
+Full-stack developer. I design and build reliable software that solves
+real problems, and keep it running in production. Based in Istanbul.
+
+**Currently**
+
+- Product lead of SERAMIKCIM, a BIM desktop app that lets architects
+  produce quantity take-offs, quotes and photorealistic renders from
+  bathroom designs (C++20, Qt6, OpenGL).
+- Building and running the website, booking and payment system, and
+  servers of a kids' tech education studio as its sole developer
+  (PHP, MariaDB, Podman, Caddy).
+- Working with AI agents; architecture, product decisions and code review
+  stay with me (Claude Code, Codex).
+
+**Tech**
+
+- **Web:** PHP, JavaScript, TypeScript, SvelteKit, Tailwind
+- **Mobile:** Flutter/Dart, Kotlin (Jetpack Compose)
+- **Desktop:** C#/.NET, C++/Qt6
+- **Databases:** MySQL, MariaDB
+- **Servers:** Linux, NixOS, Podman/Docker, Caddy, Nginx
+- **Learning:** Rust
+
+**Contact:** keremcemerturk@gmail.com
