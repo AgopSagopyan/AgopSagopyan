@@ -12,7 +12,7 @@ real problems, and keep it running in production. Based in Istanbul.
   servers of a kids' tech education studio as its sole developer
   (PHP, MariaDB, Podman, Caddy).
 - Working with AI agents; architecture, product decisions and code review
-  stay with me (Claude Code, Codex).
+  stay with me (Claude Code, Codex, Antigravity).
 
 **Tech**
 
